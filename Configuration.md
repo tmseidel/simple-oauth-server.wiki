@@ -1,0 +1,5 @@
+To use the project in your application you have to configure users, grants and applications. simple-oauth-server itself provides no user-interface for configuration, but a REST-interface, that can be used to configure the data.
+
+If you're running your instance on http://localhost:8080, a swagger-definition is available at http://localhost:8080/auth/swagger/swagger.json. This file can be used for any swagger-ui tooling (for example https://editor.swagger.io/) to easily setup the data.
+
+The configuration REST-API uses the project it self to authorize the API-operations, that means you need a valid access token for any API configuration operation. The access token needs the grant `data.superadmin` to configure all data. To create an access token via the Client-Crendtial-Flow see [the Getting started Guide](https://github.com/tmseidel/simple-oauth-server/wiki/Getting-started#testing-the-first-oauth-authentication-flow)
