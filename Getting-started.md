@@ -28,7 +28,10 @@ simple-oauth/
 └── simple-oauth-server-VERSION.jar (App-Executable)
 ```
 # Initial Setup & Configuration
-After the start the application has an empty database without any application or user registration. The configuration of the system is implemented by a simple REST interface that is protected by the server's OAuth mechanism itself, so the first step is to create an initial application-registration for the configuration API, so that you can use the OAuth Client-Credential-Flow to obtain an access token. With this access token you can access the REST-configuration API. 
+After the start the application has an empty database without any application or user registration. The configuration of the system is implemented by a simple REST interface that is protected by the server's OAuth mechanism itself, so the first step is to create an initial application-registration for the configuration API, so that you can use the OAuth Client-Credential-Flow to obtain an access token. With this access token you can access the REST-configuration API.
+If you install the application make sure to have an empty data folder. The download of the software does not come with any predefined secrets, private or public keys. Be sure that they are generted when initializing the application.
+## Download the Client-Configuration-Console
+**simple-oauth-server** provides a console-application to configure any instance of the software. To download the console-application visit the [simple-oauth-client-configurator Project](https://github.com/tmseidel/simple-oauth-config-client) and download the latest release to connect to your instance.
 ## Create the initial API application
 To create the initial application you have to send the OAuth server a request to get the `client_id` and the `client_secret` with the following command
 ```
