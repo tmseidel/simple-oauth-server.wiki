@@ -12,4 +12,9 @@ Users have multiple scopes. That means they are authorized to use a dedicated fe
 
 
 For a successful authorization on the resource-server users must assigned to applications, that means they are authorized to use the application in general.
+To assign an application (or several applications) to an user use the command `assign-applications-to-user`
+
+<img width="698" alt="assign_apps_to_user" src="https://user-images.githubusercontent.com/192797/164995920-17b92ef0-8791-4b69-987a-3ca59f47db14.png">
+
+
 
